@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Andrews Duah 👋
 
-<!--
-**Andrews-del-art/Andrews-del-art** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an engineering student interested in robotics, aerospace, and technology.
 
-Here are some ideas to get you started:
+I'm passionate about understanding how things work and building solutions to real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently learning
+- Python
+- C++
+- Robotics and autonomous systems
+
+### Projects
+- **GreenRoute** – Contributed to the database for a transport booking platform. Our team won Global Young Innovators STEAM FEST 2026.
+
+### Interests
+- Robotics
+- Aerospace Engineering
+- Embedded Systems
+- Software Development
