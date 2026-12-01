@@ -1,4 +1,4 @@
-# Hi, I'm Andrews Duah 👋
+# Hi, I'm Andrews Duah 
 
 I'm an engineering student interested in robotics, aerospace, and technology.
 
